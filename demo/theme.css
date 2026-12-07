@@ -1,0 +1,2 @@
+:root{--font-body:'Nunito', system-ui, sans-serif;--font-head:'Playfair Display', Georgia, serif;--bg:#FBF8F6;--surface:#FFFFFF;--surface-2:#F6EBEA;--text:#2B2324;--muted:#9E1B3F;--accent:#C8234F;--accent-dark:#9E1B3F;--accent-text:#FFFFFF;--line:#EADCD8;--ochre:#B98A5E;--hero-bg:#F3E1E0;--hero-text:#2B2324;--hero-eyebrow:#9E1B3F;--hero-muted:#5E4F50;--ok:#3F7A4E;--err:#B3261E;--telegram:#1C78AA;--radius:14px;--radius-sm:10px;--gap:16px;--shadow:0 8px 28px rgba(43,35,36,.08)}
+body{font-family:var(--font-body)}
